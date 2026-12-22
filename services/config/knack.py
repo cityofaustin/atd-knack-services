@@ -267,6 +267,12 @@ CONFIG = {
             "socrata_resource_id": "df22-6dur",
             "location_field_id": "field_182",
         },
+        "view_5061": {
+            "description": "Signal Retiming",
+            "scene": "scene_2047",
+            "modified_date_field": "field_4169",
+            "socrata_resource_id": "pf4n-4rq3",
+        },
     },
     "signs-markings": {
         "view_3099": {
@@ -421,6 +427,12 @@ CONFIG = {
                 },
             },
         },
+        "view_1472": {
+            "description": "Purchase request transactions",
+            "scene": "scene_562",
+            "modified_date_field": "field_1524",
+            "socrata_resource_id": "hjh7-gbfv"
+        }
     },
     "smart-mobility": {
         "view_396": {
