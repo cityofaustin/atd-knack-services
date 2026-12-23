@@ -267,6 +267,18 @@ CONFIG = {
             "socrata_resource_id": "df22-6dur",
             "location_field_id": "field_182",
         },
+        "view_5061": {
+            "description": "Signal Retiming",
+            "scene": "scene_2047",
+            "modified_date_field": "field_4169",
+            "socrata_resource_id": "pf4n-4rq3",
+        },
+        "view_5040": {
+            "description": "Project requests",
+            "scene": "scene_2038",
+            "modified_date_field": "field_4682",
+            "socrata_resource_id": "cs6c-b6bz",
+        },
     },
     "signs-markings": {
         "view_3099": {
@@ -421,6 +433,12 @@ CONFIG = {
                 },
             },
         },
+        "view_1472": {
+            "description": "Purchase request transactions",
+            "scene": "scene_562",
+            "modified_date_field": "field_1524",
+            "socrata_resource_id": "hjh7-gbfv"
+        }
     },
     "smart-mobility": {
         "view_396": {
@@ -528,6 +546,14 @@ CONFIG = {
             "modified_date_field": "field_2812",
             "socrata_resource_id": "7qcz-v6sa",
             "location_field_id": "field_5327"
+        }
+    },
+    "urban-forestry": {
+        "view_331": {
+            "description": "Urban forestry requests",
+            "scene": "scene_178",
+            "modified_date_field": "field_275",
+            "socrata_resource_id": "8rrk-9juz",
         }
     }
 }
