@@ -273,12 +273,6 @@ CONFIG = {
             "modified_date_field": "field_4169",
             "socrata_resource_id": "pf4n-4rq3",
         },
-        "view_5040": {
-            "description": "Project requests",
-            "scene": "scene_2038",
-            "modified_date_field": "field_4682",
-            "socrata_resource_id": "cs6c-b6bz",
-        },
     },
     "signs-markings": {
         "view_3099": {
